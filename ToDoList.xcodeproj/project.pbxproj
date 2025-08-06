@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D2F75BCE2E34BD7B00243D0E /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75BCD2E34BD7B00243D0E /* FirebaseAI */; };
+		D2F75BD02E34BD7B00243D0E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75BCF2E34BD7B00243D0E /* FirebaseAuth */; };
+		D2F75BD22E34BD7B00243D0E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75BD12E34BD7B00243D0E /* FirebaseCore */; };
+		D2F75BD42E34BD7B00243D0E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75BD32E34BD7B00243D0E /* FirebaseFirestore */; };
+		D2F75BD62E34BD7B00243D0E /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75BD52E34BD7B00243D0E /* FirebaseFunctions */; };
+		D2F75C2B2E3A852F00243D0E /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75C2A2E3A852F00243D0E /* GoogleSignIn */; };
+		D2F75C2D2E3A852F00243D0E /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75C2C2E3A852F00243D0E /* GoogleSignInSwift */; };
+		D2F75C4B2E413E0100243D0E /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75C4A2E413E0100243D0E /* FirebaseStorage */; };
+		D2F75C512E4301A100243D0E /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75C502E4301A100243D0E /* FirebaseAppCheck */; };
+		D2F75C532E4301A100243D0E /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = D2F75C522E4301A100243D0E /* FirebaseRemoteConfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D2F75BBE2E34BB0300243D0E /* ToDoList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoList.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D2F75C312E3A8BC900243D0E /* Exceptions for "ToDoList" folder in "ToDoList" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D2F75BBD2E34BB0300243D0E /* ToDoList */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D2F75BC02E34BB0300243D0E /* ToDoList */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D2F75C312E3A8BC900243D0E /* Exceptions for "ToDoList" folder in "ToDoList" target */,
+			);
+			path = ToDoList;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D2F75BBB2E34BB0300243D0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2F75BCE2E34BD7B00243D0E /* FirebaseAI in Frameworks */,
+				D2F75BD42E34BD7B00243D0E /* FirebaseFirestore in Frameworks */,
+				D2F75C2D2E3A852F00243D0E /* GoogleSignInSwift in Frameworks */,
+				D2F75BD62E34BD7B00243D0E /* FirebaseFunctions in Frameworks */,
+				D2F75BD22E34BD7B00243D0E /* FirebaseCore in Frameworks */,
+				D2F75C4B2E413E0100243D0E /* FirebaseStorage in Frameworks */,
+				D2F75BD02E34BD7B00243D0E /* FirebaseAuth in Frameworks */,
+				D2F75C512E4301A100243D0E /* FirebaseAppCheck in Frameworks */,
+				D2F75C2B2E3A852F00243D0E /* GoogleSignIn in Frameworks */,
+				D2F75C532E4301A100243D0E /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D2F75BB52E34BB0300243D0E = {
+			isa = PBXGroup;
+			children = (
+				D2F75BC02E34BB0300243D0E /* ToDoList */,
+				D2F75BBF2E34BB0300243D0E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D2F75BBF2E34BB0300243D0E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2F75BBE2E34BB0300243D0E /* ToDoList.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D2F75BBD2E34BB0300243D0E /* ToDoList */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2F75BC92E34BB0600243D0E /* Build configuration list for PBXNativeTarget "ToDoList" */;
+			buildPhases = (
+				D2F75BBA2E34BB0300243D0E /* Sources */,
+				D2F75BBB2E34BB0300243D0E /* Frameworks */,
+				D2F75BBC2E34BB0300243D0E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D2F75BC02E34BB0300243D0E /* ToDoList */,
+			);
+			name = ToDoList;
+			packageProductDependencies = (
+				D2F75BCD2E34BD7B00243D0E /* FirebaseAI */,
+				D2F75BCF2E34BD7B00243D0E /* FirebaseAuth */,
+				D2F75BD12E34BD7B00243D0E /* FirebaseCore */,
+				D2F75BD32E34BD7B00243D0E /* FirebaseFirestore */,
+				D2F75BD52E34BD7B00243D0E /* FirebaseFunctions */,
+				D2F75C2A2E3A852F00243D0E /* GoogleSignIn */,
+				D2F75C2C2E3A852F00243D0E /* GoogleSignInSwift */,
+				D2F75C4A2E413E0100243D0E /* FirebaseStorage */,
+				D2F75C502E4301A100243D0E /* FirebaseAppCheck */,
+				D2F75C522E4301A100243D0E /* FirebaseRemoteConfig */,
+			);
+			productName = ToDoList;
+			productReference = D2F75BBE2E34BB0300243D0E /* ToDoList.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2F75BB62E34BB0300243D0E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D2F75BBD2E34BB0300243D0E = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = D2F75BB92E34BB0300243D0E /* Build configuration list for PBXProject "ToDoList" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D2F75BB52E34BB0300243D0E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				D2F75C292E3A852F00243D0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D2F75BBF2E34BB0300243D0E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D2F75BBD2E34BB0300243D0E /* ToDoList */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D2F75BBC2E34BB0300243D0E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D2F75BBA2E34BB0300243D0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D2F75BC72E34BB0600243D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B5767PY4VQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D2F75BC82E34BB0600243D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B5767PY4VQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D2F75BCA2E34BB0600243D0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B5767PY4VQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoList/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "To Do List";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "แอปนี้ต้องการเข้าถึงไมโครโฟนเพื่อบันทึกเสียงของคุณ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kookkoo.ToDoList;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D2F75BCB2E34BB0600243D0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B5767PY4VQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoList/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "To Do List";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "แอปนี้ต้องการเข้าถึงไมโครโฟนเพื่อบันทึกเสียงของคุณ";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kookkoo.ToDoList;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D2F75BB92E34BB0300243D0E /* Build configuration list for PBXProject "ToDoList" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2F75BC72E34BB0600243D0E /* Debug */,
+				D2F75BC82E34BB0600243D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2F75BC92E34BB0600243D0E /* Build configuration list for PBXNativeTarget "ToDoList" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2F75BCA2E34BB0600243D0E /* Debug */,
+				D2F75BCB2E34BB0600243D0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+		D2F75C292E3A852F00243D0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D2F75BCD2E34BD7B00243D0E /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		D2F75BCF2E34BD7B00243D0E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D2F75BD12E34BD7B00243D0E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D2F75BD32E34BD7B00243D0E /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		D2F75BD52E34BD7B00243D0E /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		D2F75C2A2E3A852F00243D0E /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75C292E3A852F00243D0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		D2F75C2C2E3A852F00243D0E /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75C292E3A852F00243D0E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		D2F75C4A2E413E0100243D0E /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		D2F75C502E4301A100243D0E /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		D2F75C522E4301A100243D0E /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D2F75BCC2E34BD7B00243D0E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D2F75BB62E34BB0300243D0E /* Project object */;
+}
